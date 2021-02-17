@@ -1,13 +1,12 @@
 Welcome to the  wiki!
 # 2020-2021-LTAW-Practicas
-![](vscode-icon.png)
+![](github-logo.png)
 
 
 ## Contenido
-- [ intro ](# intro)
-    - [ intro ](# intro)
-      - [ intro ](# intro)
-         - [ intro ](# intro)
+- [intro](#Licencia)
+    - [intro](#titulo-a-anclar)
+      - [intro](#titulo-a-anclar)
 
 ## Enlaces
 [link](https://nodejs.org/es/)
