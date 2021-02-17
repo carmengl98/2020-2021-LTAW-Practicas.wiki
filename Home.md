@@ -4,9 +4,12 @@ Welcome to the  wiki!
 
 
 ## Contenido
-- [intro](#Licencia)
-    - [intro](#titulo-a-anclar)
-      - [intro](#titulo-a-anclar)
+- [intro](#titulo-a-anclar)
+- [intro](#titulo-a-anclar)
+- [intro](#titulo-a-anclar)
+- [Enlaces](#Enlaces)
+- [Licencia](#Licencia)
+- [Próximo contenido](#titulo-a-anclar)
 
 ## Enlaces
 [link](https://nodejs.org/es/)
@@ -21,4 +24,4 @@ Welcome to the  wiki!
 - [ ] Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
 - [ ] Panel lateral índice
 - [ ] Enlaces: 
-- [ ] Licencia: 
+- [x] Licencia: 
