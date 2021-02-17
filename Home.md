@@ -1,7 +1,7 @@
 Welcome to the  wiki!
 # 2020-2021-LTAW-Practicas
-![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/raw/main/P0/github-logo.png)
-
+![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/raw/main/P0/wiki/github-logo.png)
+![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/raw/main/P0/wiki/vscode-icon.png)
 
 
 ## Contenido
