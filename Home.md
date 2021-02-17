@@ -1,5 +1,7 @@
-Welcome to the 2020-2021-LTAW-Practicas wiki!
-#  2020-2021-LTAW-Practicas
+Welcome to the  wiki!
+# 2020-2021-LTAW-Practicas
+![](vscode-icon.png)
+
 
 ## Contenido
 - [ intro ](# intro)
@@ -7,6 +9,11 @@ Welcome to the 2020-2021-LTAW-Practicas wiki!
       - [ intro ](# intro)
          - [ intro ](# intro)
 
+## Enlaces
+[link](https://nodejs.org/es/)
+
+## Licencia
+![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
 
 ## Próximo contenido:
 - [ ] Portada o cabecera general
