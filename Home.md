@@ -1,8 +1,7 @@
 Welcome to the  wiki!
 # 2020-2021-LTAW-Practicas
 
-![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/raw/main/P0/wiki/github-logo.png)
-![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/raw/main/P0/wiki/vscode-icon.png)
+
 
 
 ## Contenido
@@ -14,14 +13,19 @@ Welcome to the  wiki!
 - [Próximo contenido](#titulo-a-anclar)
 
 ## Breve CV
+> Cuentas personales :
 
-- Cuenta
+
+[![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/raw/main/P0/wiki/github-logo.png)](https://github.com/carmengl98)
+[![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/blob/main/P0/wiki/instagram.png)](https://www.instagram.com/carmengl98/)
+[![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/blob/main/P0/wiki/twitter.png)](https://twitter.com/carmen98g)
+![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/raw/main/P0/wiki/vscode-icon.png)
 
 ## Enlaces
  
 - [Universidad Rey Juan Carlos(Madrid)](https://www.urjc.es/)
 - [Ingeniería en sistemas audiovisuales y multimedia URJC](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
-- [Página inicio LTAW](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
+- [Página de inicio LTAW](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
 - [Juan González Gómez](https://es.wikipedia.org/wiki/Juan_Gonz%C3%A1lez_G%C3%B3mez)
 
 ## Licencia
@@ -33,5 +37,5 @@ Welcome to the  wiki!
 - [ ] Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 - [ ] Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
 - [ ] Panel lateral índice
-- [ ] Enlaces: 
+- [x] Enlaces: 
 - [x] Licencia: 
