@@ -1,5 +1,6 @@
 Welcome to the  wiki!
 # 2020-2021-LTAW-Practicas
+
 ![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/raw/main/P0/wiki/github-logo.png)
 ![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/raw/main/P0/wiki/vscode-icon.png)
 
@@ -12,11 +13,19 @@ Welcome to the  wiki!
 - [Licencia](#Licencia)
 - [Próximo contenido](#titulo-a-anclar)
 
+## Breve CV
+
+- Cuenta
+
 ## Enlaces
-[link](https://nodejs.org/es/)
+ 
+- [Universidad Rey Juan Carlos(Madrid)](https://www.urjc.es/)
+- [Ingeniería en sistemas audiovisuales y multimedia URJC](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
+- [Página inicio LTAW](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
+- [Juan González Gómez](https://es.wikipedia.org/wiki/Juan_Gonz%C3%A1lez_G%C3%B3mez)
 
 ## Licencia
-![](https://upload.wikimedia.org/wikipedia/commons/2/2f/CC_BY-SA_3.0.png)
+![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia.png)
 
 ## Próximo contenido:
 - [ ] Portada o cabecera general
