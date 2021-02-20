@@ -6,11 +6,11 @@ Welcome to the  wiki!
 
 ## Contenido
 - [Portada](#Portada)
-- [Breve CV](#Breve CV)
-- [Descripción del equipo](#Descripción del equipo)
+- [Breve CV](#BreveCV)
+- [Descripción del equipo](#Descripcióndelequipo)
 - [Enlaces](#Enlaces)
 - [Licencia](#Licencia)
-- [Próximo contenido](#titulo-a-anclar)
+- [Próximo contenido](#Próximo_contenido)
 
 ## Breve CV
 
@@ -32,7 +32,7 @@ Welcome to the  wiki!
 ## Licencia
 ![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia.png)
 
-## Próximo contenido:
+## Próximo contenido
 - [ ] Portada o cabecera general
 - [x] Índice de contenido: 
 - [ ] Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
