@@ -5,8 +5,7 @@ Welcome to the  wiki!
 ## Portada
 
 
-
-## Contenido
+## Contenidos
 - [Portada](#Portada)
 - [Breve CV](#breve-cv)
 - [Descripción del equipo](#descripción-del-equipo)
@@ -15,8 +14,11 @@ Welcome to the  wiki!
 - [Próximo contenido](#próximo-contenido)
 
 ## Breve CV
-**ESTUDIOS:**
-> Grado: Ingeniería en Sistemas Audiovisuales y Multimedia
+**Nombre:** 
+Carmen González López
+
+**Estudios:** 
+Ingeniería en Sistemas Audiovisuales y Multimedia 
 ***
 **CUENTAS PERSONALES :** 
 
@@ -28,9 +30,8 @@ Welcome to the  wiki!
 
 |          Procesador         |  Sistema operativo |   RAM  |  
 |-----------------------------|--------------------|--------|
-| Intel(R) Core(TM) i7-6600U CPU @ 2.60GHz, 2808 Mhz  |  Windows 10 (x64)  |  8 GB  |   
+| Intel(R) Core(TM) i7-6600U CPU @ 2.60GHz, 2808 Mhz  |  Windows 10 Home (x64)  |  8 GB  |   
                            
-
 
 ## Enlaces
 
@@ -39,16 +40,29 @@ Welcome to the  wiki!
 - [Juan González Gómez](https://es.wikipedia.org/wiki/Juan_Gonz%C3%A1lez_G%C3%B3mez)
 - [Juan González Gómez (github)](https://github.com/Obijuan)
 
-
 ## Próximo contenido
 - [ ] Portada o cabecera general
-***
-- [ ] Práctica 0: Herramientas: Github, VSCode, wiki y Markdown
+- [x] Práctica 0: Herramientas: Github, VSCode, wiki y Markdown
+  - [ ] Ejercicio 5
 - [ ] Práctica 1: Node.js
 - [ ] Práctica 2: Django
 - [ ] Práctica 3: Interacción Cliente-Servidor
 - [ ] Práctica 4: WebSockets
 - [ ] Práctica 5: Electron
+
+
+***
+**MATERIAL DE LTAW:**
+
+> *Introducción a las tecnologías WEB*
+
+> *Repaso de HTTP*
+
+> *Documentos: JSON, XML*
+
+> *Tecnología servidor: NODE, DJANGO*
+
+> *Interacción: Cookies, AJAX, Websockets*
 
 ## Licencia
 ![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia.png)
