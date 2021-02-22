@@ -9,28 +9,27 @@ Welcome to the  wiki!
 ## Contenido
 - [Portada](#Portada)
 - [Breve CV](#breve-cv)
-- [Descripción del equipo](#Descripción-del-equipo)
+- [Descripción del equipo](#descripción-del-equipo)
 - [Enlaces](#Enlaces)
 - [Licencia](#Licencia)
-- [Próximo contenido](#Próximo_contenido)
+- [Próximo contenido](#próximo-contenido)
 
 ## Breve CV
+**ESTUDIOS:**
 > Grado: Ingeniería en Sistemas Audiovisuales y Multimedia
-
-*Cuentas personales :* 
 ***
+**CUENTAS PERSONALES :** 
+
 [![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/raw/main/P0/wiki/github-logo.png)](https://github.com/carmengl98)
 [![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/blob/main/P0/wiki/instagram.png)](https://www.instagram.com/carmengl98/)
 [![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/blob/main/P0/wiki/twitter.png)](https://twitter.com/carmen98g)
 
 ## Descripción del equipo
-*El equipo*
 
-|         | Hadware | S.O| periféricos| Col4 |
-|---------|-------|------|------|------|
-|  Fila 1 |   1   |   2  |   3  |  4   |
-|  Fila 2 |   2   |   4  |   6  |  8   |
-|  Fila 3 |   3   |   6  |   9  |  12  |
+|          Procesador         |  Sistema operativo |   RAM  |  
+|-----------------------------|--------------------|--------|
+| Intel(R) Core(TM) i7-6600U CPU @ 2.60GHz, 2808 Mhz  |  Windows 10 (x64)  |  8 GB  |   
+                           
 
 
 ## Enlaces
@@ -41,12 +40,8 @@ Welcome to the  wiki!
 - [Juan González Gómez (github)](https://github.com/Obijuan)
 
 
-
 ## Próximo contenido
 - [ ] Portada o cabecera general
-- [x] Índice de contenido: 
-- [ ] Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
-- [ ] Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
 ***
 - [ ] Práctica 0: Herramientas: Github, VSCode, wiki y Markdown
 - [ ] Práctica 1: Node.js
