@@ -8,8 +8,8 @@ Welcome to the  wiki!
 
 ## Contenido
 - [Portada](#Portada)
-- [Breve CV](#BreveCV)
-- [Descripción del equipo](#Descripcióndelequipo)
+- [Breve CV](#breve-cv)
+- [Descripción del equipo](#Descripción-del-equipo)
 - [Enlaces](#Enlaces)
 - [Licencia](#Licencia)
 - [Próximo contenido](#Próximo_contenido)
