@@ -1,9 +1,7 @@
-Welcome to the  wiki!
-# 2020-2021-LTAW-Practicas
-
+# Home
 
 ## Portada
-[]!(P0/wiki/cabecera.JPG)
+![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/blob/main/P0/wiki/cabecera.JPG)
 
 ## Contenidos
 - [Portada](#Portada)
@@ -41,7 +39,6 @@ Ingeniería en Sistemas Audiovisuales y Multimedia
 - [Juan González Gómez (github)](https://github.com/Obijuan)
 
 ## Próximo contenido
-- [ ] Portada o cabecera general
 - [x] Práctica 0: Herramientas: Github, VSCode, wiki y Markdown
   - [ ] Ejercicio 5
 - [ ] Práctica 1: Node.js
