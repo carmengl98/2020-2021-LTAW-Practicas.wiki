@@ -1,3 +1,4 @@
+-(Home)[#Home]
 # Prácticas
 - Práctica 0
 - Práctica 1
