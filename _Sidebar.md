@@ -1,4 +1,4 @@
-- [Home](#Home)
+- [Home](/carmengl98/2020-2021-LTAW-Practicas/wiki)
 # Prácticas
 - [Práctica 0](/carmengl98/2020-2021-LTAW-Practicas/tree/main/P0)
 - [Práctica 1](/carmengl98/2020-2021-LTAW-Practicas/wiki/Práctica-1)
