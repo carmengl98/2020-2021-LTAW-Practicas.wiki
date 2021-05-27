@@ -17,7 +17,7 @@ Puedes incluir las mejoras que consideres (¡Imaginación al poder!). No olvides
 - Necesitarás tener instalado Node.js a partir de la versión 14.15.5.
 
 ### Paso 2. Descargamos los archivos usados para crear el chat.
-- Descargaremos los archivos usados para la tienda que se encuentra en **https://github.com/carmengl98/2020-2021-LTAW-Practicas/tree/main/P3**.
+- Descargaremos los archivos usados para el chat que se encuentra en **https://github.com/carmengl98/2020-2021-LTAW-Practicas/tree/main/P3**.
 - Estos archivos los guardaremos en una carpeta en nuestro ordenador.
 
 ### Paso 3. Descargaremos los módulos que hemos utilizado para crear el chat.
@@ -28,7 +28,7 @@ Puedes incluir las mejoras que consideres (¡Imaginación al poder!). No olvides
 `npm i socket.io`
 
 ### Paso 4. Lanzamos el servidor web con node.js.
-- Abrimos un terminal en la carpeta donde se encuentren los archivos del chat que hemos descargado y ejecutamos los siguiente: node tienda.js
+- Abrimos un terminal en la carpeta donde se encuentren los archivos del chat que hemos descargado y ejecutamos los siguiente: node chat-server.js
 
 ### Paso 5. Abrimos un navegador.
 - Abrimos un navegador e introducimos la url del localhost en el puerto 9000, ya que es el puerto donde está escuchando el servidor: **http://localhost:9000**.
