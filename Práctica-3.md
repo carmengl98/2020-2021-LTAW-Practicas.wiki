@@ -23,4 +23,17 @@ Puedes incluir las mejoras que consideres (¡Imaginación al poder!). No olvides
 ### Paso 3. Descargaremos los módulos que hemos utilizado para crear el chat.
 - Mediante los siguientes comandos instalamos los módulos:  
 `npm i websocket`  
+`npm i colors`   
+`npm i express`  
+`npm i socket.io`
 
+### Paso 4. Lanzamos el servidor web con node.js.
+- Abrimos un terminal en la carpeta donde se encuentren los archivos del chat que hemos descargado y ejecutamos los siguiente: node tienda.js
+
+### Paso 5. Abrimos un navegador.
+- Abrimos un navegador e introducimos la url del localhost en el puerto 9000, ya que es el puerto donde está escuchando el servidor: **http://localhost:9000**.
+  
+### Paso 6. Chat cargado!!!
+
+## Licencia
+![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia.png)
