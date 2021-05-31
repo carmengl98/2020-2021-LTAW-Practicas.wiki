@@ -1,7 +1,9 @@
+# Práctica 4
 ![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/blob/main/P0/wiki/CapturaP4.JPG)
 
-En esta práctica convertimos el servidor de Chat de la práctica 3 en una aplición Electron nativa.
-## Front-end
+## Especificaciones
+En esta práctica convertimos el servidor de Chat de la práctica 3 en una aplicación Electron nativa. Esta aplicación tiene una interfaz gráfica que nos muestra los mensajes que se han enviado, el número de usuarios, la URL a la que nos tenemos que conectar para chatear... 
+
 
 ## Mejoras
 Puedes incluir las mejoras que consideres (¡Imaginación al poder!). No olvides indicarlas en la documentación. Algunas propuestas de mejoras:
@@ -29,14 +31,13 @@ Este es un pantallazo de otro servidor de chat en el que se incluye la URL en un
 `npm i electron-builder --save-dev`
 
 ### Paso 4. Lanzamos el servidor web con node.js.
-Abrimos un terminal en la carpeta donde se encuentren los archivos del chat que hemos descargado y ejecutamos los siguiente: `npm start`
-
+Abrimos un terminal en la carpeta donde se encuentren los archivos del chat que hemos descargado y ejecutamos los siguiente: `npm start` y se nos abrirá electron. Este nos muestra la siguiente información: la versión de node, la versión de electron, la versión de Chrome y el número de usuarios. Además de un botón que imprimirá mensajes de prueba.
 
 ### Paso 5. Abrimos un navegador.
-- Abrimos un navegador e introducimos la url del localhost en el puerto 9000, ya que es el puerto donde está escuchando el servidor: **http://localhost:9000**.
+- Abrimos un navegador e introducimos la url que nos aparece en electron.
 
-
-### Paso 6. Chat cargada!!!
+### Paso 6. Chat cargado!!!
+- Cuando empecemos a chatear todos los mensajes aparecerán también en electron.
 
 ## Licencia
 ![](https://github.com/carmengl98/2020-2021-LTAW-Practicas/blob/main/P0/wiki/licencia.png)
