@@ -13,11 +13,7 @@ Cuando el servidor detecta que llega un mensaje que empieza por el carácter '/'
 
 ## Mejoras
 - Incluir sonidos cuando se reciben mensajes
-- Permitir que los usuarios tengan nicknames
-- Añadir la funcionalidad de "El usuario x está escribiendo..."
-- Mostrar los usuarios que están conectados
-- Mensajes directos entre usuarios
-----------------------------------------------------------
+- Mostrar los usuarios que están conectados.
 - Podemos ver que usuario nos ha enviado cada mensaje. 
 
 ## Manual de usuario. ¿Cómo lo ejecuto en local?.
