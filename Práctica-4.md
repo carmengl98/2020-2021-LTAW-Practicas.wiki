@@ -6,7 +6,6 @@ En esta práctica convertimos el servidor de Chat de la práctica 3 en una aplic
 
 
 ## Mejoras
-- Mostrar la URL de conexión mediante un código QR en la interfaz gráfica. De esta manera la gente lo puede abrir fácilmente desde sus móviles sin escribir nada
 - Mostrar más información del sistema: arquitectura, máquina, directorios...
 
 ## Manual de usuario. ¿Cómo lo ejecuto en local?.
