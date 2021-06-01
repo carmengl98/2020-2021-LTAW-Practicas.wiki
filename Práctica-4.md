@@ -6,11 +6,8 @@ En esta práctica convertimos el servidor de Chat de la práctica 3 en una aplic
 
 
 ## Mejoras
-Puedes incluir las mejoras que consideres (¡Imaginación al poder!). No olvides indicarlas en la documentación. Algunas propuestas de mejoras:
-- Empaquetado de la app, para el sistema operativo que uses
 - Mostrar la URL de conexión mediante un código QR en la interfaz gráfica. De esta manera la gente lo puede abrir fácilmente desde sus móviles sin escribir nada
 - Mostrar más información del sistema: arquitectura, máquina, directorios...
-Este es un pantallazo de otro servidor de chat en el que se incluye la URL en un código QR:
 
 ## Manual de usuario. ¿Cómo lo ejecuto en local?.
 
