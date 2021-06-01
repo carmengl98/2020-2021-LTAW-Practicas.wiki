@@ -40,12 +40,11 @@ Ingeniería en Sistemas Audiovisuales y Multimedia
 
 ## Próximo contenido
 - [x] Práctica 0: Herramientas: Github, VSCode, wiki y Markdown
-  - [ ] Ejercicio 5
-- [ ] Práctica 1: Node.js
-- [ ] Práctica 2: Django
-- [ ] Práctica 3: Interacción Cliente-Servidor
-- [ ] Práctica 4: WebSockets
-- [ ] Práctica 5: Electron
+  - [X] Ejercicio 5
+- [X] Práctica 1: Node.js
+- [X] Práctica 2: Interacción cliente-servidor
+- [X] Práctica 3: WebSockets
+- [X] Práctica 4: Electron
 
 
 ***
